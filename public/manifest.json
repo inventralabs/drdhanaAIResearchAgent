@@ -1,0 +1,8 @@
+{
+  "short_name": "Dr. AI",
+  "name": "Dr. AI Research Analysis Assistant",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f4f0dc",
+  "background_color": "#f7f7f2"
+}
